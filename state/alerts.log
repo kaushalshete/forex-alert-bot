@@ -3652,3 +3652,17 @@ To https://github.com/kaushalshete/forex-alert-bot
 2026-12-06T19:44:34+00:00 State committed and pushed (final).
 2026-12-06T19:44:34+00:00 Run complete.
 2026-12-07T00:59:42+00:00 Starting run. loop_minutes=50 tick=60s active_alerts=0 credits_used=0
+2026-12-07T01:09:45+00:00 State committed and pushed (tick).
+2026-12-07T01:16:31+00:00 getUpdates failed, will retry: HTTP 502 from getUpdates: {"ok":false,"error_code":502,"description":"Bad Gateway"}
+2026-12-07T01:16:32+00:00 getUpdates failed, will retry: HTTP 502 from getUpdates: {"ok":false,"error_code":502,"description":"Bad Gateway"}
+2026-12-07T01:16:32+00:00 getUpdates failed, will retry: HTTP 502 from getUpdates: {"ok":false,"error_code":502,"description":"Bad Gateway"}
+2026-12-07T01:16:32+00:00 getUpdates failed, will retry: HTTP 502 from getUpdates: {"ok":false,"error_code":502,"description":"Bad Gateway"}
+2026-12-07T01:16:33+00:00 getUpdates failed, will retry: HTTP 502 from getUpdates: {"ok":false,"error_code":502,"description":"Bad Gateway"}
+2026-12-07T01:16:33+00:00 getUpdates failed, will retry: HTTP 502 from getUpdates: {"ok":false,"error_code":502,"description":"Bad Gateway"}
+2026-12-07T01:16:33+00:00 getUpdates failed, will retry: HTTP 502 from getUpdates: {"ok":false,"error_code":502,"description":"Bad Gateway"}
+2026-12-07T01:16:33+00:00 getUpdates failed, will retry: HTTP 502 from getUpdates: {"ok":false,"error_code":502,"description":"Bad Gateway"}
+2026-12-07T01:16:34+00:00 getUpdates failed, will retry: HTTP 502 from getUpdates: {"ok":false,"error_code":502,"description":"Bad Gateway"}
+2026-12-07T01:16:34+00:00 getUpdates failed, will retry: HTTP 502 from getUpdates: {"ok":false,"error_code":502,"description":"Bad Gateway"}
+2026-12-07T01:17:10+00:00 getUpdates failed, will retry: network error calling getUpdates: The read operation timed out
+2026-12-07T01:17:35+00:00 getUpdates failed, will retry: network error calling getUpdates: The read operation timed out
+2026-12-07T01:18:26+00:00 getUpdates failed, will retry: network error calling getUpdates: The read operation timed out
