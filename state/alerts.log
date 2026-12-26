@@ -4204,3 +4204,14 @@ To https://github.com/kaushalshete/forex-alert-bot
 2026-12-25T21:46:42+00:00 State committed and pushed (final).
 2026-12-25T21:46:42+00:00 Run complete.
 2026-12-26T00:59:46+00:00 Starting run. loop_minutes=50 tick=60s active_alerts=0 credits_used=0
+2026-12-26T01:09:59+00:00 State committed and pushed (tick).
+2026-12-26T01:12:50+00:00 getUpdates failed, will retry: HTTP 429 from getUpdates: {"ok":false,"error_code":429,"description":"Too Many Requests: retry after 5","parameters":{"retry_after":5}}
+2026-12-26T01:12:51+00:00 getUpdates failed, will retry: HTTP 429 from getUpdates: {"ok":false,"error_code":429,"description":"Too Many Requests: retry after 5","parameters":{"retry_after":5}}
+2026-12-26T01:12:54+00:00 getUpdates failed, will retry: HTTP 502 from getUpdates: {"ok":false,"error_code":502,"description":"Bad Gateway"}
+2026-12-26T01:12:54+00:00 getUpdates failed, will retry: HTTP 502 from getUpdates: {"ok":false,"error_code":502,"description":"Bad Gateway"}
+2026-12-26T01:12:54+00:00 getUpdates failed, will retry: HTTP 502 from getUpdates: {"ok":false,"error_code":502,"description":"Bad Gateway"}
+2026-12-26T01:12:55+00:00 getUpdates failed, will retry: HTTP 502 from getUpdates: {"ok":false,"error_code":502,"description":"Bad Gateway"}
+2026-12-26T01:12:55+00:00 getUpdates failed, will retry: HTTP 502 from getUpdates: {"ok":false,"error_code":502,"description":"Bad Gateway"}
+2026-12-26T01:12:55+00:00 getUpdates failed, will retry: HTTP 502 from getUpdates: {"ok":false,"error_code":502,"description":"Bad Gateway"}
+2026-12-26T01:13:33+00:00 getUpdates failed, will retry: network error calling getUpdates: The read operation timed out
+2026-12-26T01:13:58+00:00 getUpdates failed, will retry: network error calling getUpdates: The read operation timed out
